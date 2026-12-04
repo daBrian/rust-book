@@ -1,2 +1,1 @@
-next: 7 Packages, Crates and Modules:
-file:///Users/fvdmiv7/.rustup/toolchains/stable-aarch64-apple-darwin/share/doc/rust/html/book/ch08-00-common-collections.html
+file:///Users/fvdmiv7/.rustup/toolchains/stable-aarch64-apple-darwin/share/doc/rust/html/book/ch12-03-improving-error-handling-and-modularity.html#separating-concerns-in-binary-projects
