@@ -1,1 +1,3 @@
 World
+This is a new line in the file.
+Another line follows here.
